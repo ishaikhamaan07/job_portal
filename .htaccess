@@ -1,0 +1,2 @@
+# Optional - ensure PHP handles index
+DirectoryIndex index.php
